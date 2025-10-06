@@ -1,0 +1,1091 @@
+0, 51, CPU burst
+51, 1, switch to kernel mode (SYSCALL)
+52, 30, save context
+82, 1, find vector 14 in memory position 28
+83, 1, obtain ISR address 0X0165
+84, 40, ISR activity (SYSCALL)
+124, 40, ISR activity (SYSCALL)
+164, 40, ISR activity (SYSCALL)
+204, 40, ISR activity (SYSCALL)
+244, 40, ISR activity (SYSCALL)
+284, 40, ISR activity (SYSCALL)
+324, 40, ISR activity (SYSCALL)
+364, 40, ISR activity (SYSCALL)
+404, 40, ISR activity (SYSCALL)
+444, 40, ISR activity (SYSCALL)
+484, 40, ISR activity (SYSCALL)
+524, 16, ISR activity (SYSCALL)
+540, 1, IRET
+541, 39, CPU burst
+580, 1, switch to kernel mode (END_IO)
+581, 30, save context
+611, 1, find vector 14 in memory position 28
+612, 1, obtain ISR address 0X0165
+613, 40, ISR activity (END_IO)
+653, 40, ISR activity (END_IO)
+693, 40, ISR activity (END_IO)
+733, 40, ISR activity (END_IO)
+773, 40, ISR activity (END_IO)
+813, 40, ISR activity (END_IO)
+853, 40, ISR activity (END_IO)
+893, 40, ISR activity (END_IO)
+933, 40, ISR activity (END_IO)
+973, 40, ISR activity (END_IO)
+1013, 40, ISR activity (END_IO)
+1053, 16, ISR activity (END_IO)
+1069, 1, IRET
+1070, 72, CPU burst
+1142, 1, switch to kernel mode (SYSCALL)
+1143, 30, save context
+1173, 1, find vector 19 in memory position 38
+1174, 1, obtain ISR address 0X0765
+1175, 40, ISR activity (SYSCALL)
+1215, 40, ISR activity (SYSCALL)
+1255, 40, ISR activity (SYSCALL)
+1295, 40, ISR activity (SYSCALL)
+1335, 40, ISR activity (SYSCALL)
+1375, 40, ISR activity (SYSCALL)
+1415, 40, ISR activity (SYSCALL)
+1455, 40, ISR activity (SYSCALL)
+1495, 40, ISR activity (SYSCALL)
+1535, 40, ISR activity (SYSCALL)
+1575, 40, ISR activity (SYSCALL)
+1615, 40, ISR activity (SYSCALL)
+1655, 40, ISR activity (SYSCALL)
+1695, 40, ISR activity (SYSCALL)
+1735, 40, ISR activity (SYSCALL)
+1775, 40, ISR activity (SYSCALL)
+1815, 12, ISR activity (SYSCALL)
+1827, 1, IRET
+1828, 28, CPU burst
+1856, 1, switch to kernel mode (END_IO)
+1857, 30, save context
+1887, 1, find vector 19 in memory position 38
+1888, 1, obtain ISR address 0X0765
+1889, 40, ISR activity (END_IO)
+1929, 40, ISR activity (END_IO)
+1969, 40, ISR activity (END_IO)
+2009, 40, ISR activity (END_IO)
+2049, 40, ISR activity (END_IO)
+2089, 40, ISR activity (END_IO)
+2129, 40, ISR activity (END_IO)
+2169, 40, ISR activity (END_IO)
+2209, 40, ISR activity (END_IO)
+2249, 40, ISR activity (END_IO)
+2289, 40, ISR activity (END_IO)
+2329, 40, ISR activity (END_IO)
+2369, 40, ISR activity (END_IO)
+2409, 40, ISR activity (END_IO)
+2449, 40, ISR activity (END_IO)
+2489, 40, ISR activity (END_IO)
+2529, 12, ISR activity (END_IO)
+2541, 1, IRET
+2542, 32, CPU burst
+2574, 1, switch to kernel mode (SYSCALL)
+2575, 30, save context
+2605, 1, find vector 7 in memory position 14
+2606, 1, obtain ISR address 0X00BD
+2607, 40, ISR activity (SYSCALL)
+2647, 40, ISR activity (SYSCALL)
+2687, 40, ISR activity (SYSCALL)
+2727, 32, ISR activity (SYSCALL)
+2759, 1, IRET
+2760, 25, CPU burst
+2785, 1, switch to kernel mode (END_IO)
+2786, 30, save context
+2816, 1, find vector 7 in memory position 14
+2817, 1, obtain ISR address 0X00BD
+2818, 40, ISR activity (END_IO)
+2858, 40, ISR activity (END_IO)
+2898, 40, ISR activity (END_IO)
+2938, 32, ISR activity (END_IO)
+2970, 1, IRET
+2971, 11, CPU burst
+2982, 1, switch to kernel mode (SYSCALL)
+2983, 30, save context
+3013, 1, find vector 16 in memory position 32
+3014, 1, obtain ISR address 0X02DF
+3015, 40, ISR activity (SYSCALL)
+3055, 40, ISR activity (SYSCALL)
+3095, 40, ISR activity (SYSCALL)
+3135, 40, ISR activity (SYSCALL)
+3175, 40, ISR activity (SYSCALL)
+3215, 40, ISR activity (SYSCALL)
+3255, 40, ISR activity (SYSCALL)
+3295, 40, ISR activity (SYSCALL)
+3335, 40, ISR activity (SYSCALL)
+3375, 40, ISR activity (SYSCALL)
+3415, 40, ISR activity (SYSCALL)
+3455, 40, ISR activity (SYSCALL)
+3495, 40, ISR activity (SYSCALL)
+3535, 40, ISR activity (SYSCALL)
+3575, 40, ISR activity (SYSCALL)
+3615, 40, ISR activity (SYSCALL)
+3655, 40, ISR activity (SYSCALL)
+3695, 40, ISR activity (SYSCALL)
+3735, 40, ISR activity (SYSCALL)
+3775, 40, ISR activity (SYSCALL)
+3815, 40, ISR activity (SYSCALL)
+3855, 40, ISR activity (SYSCALL)
+3895, 40, ISR activity (SYSCALL)
+3935, 36, ISR activity (SYSCALL)
+3971, 1, IRET
+3972, 54, CPU burst
+4026, 1, switch to kernel mode (END_IO)
+4027, 30, save context
+4057, 1, find vector 16 in memory position 32
+4058, 1, obtain ISR address 0X02DF
+4059, 40, ISR activity (END_IO)
+4099, 40, ISR activity (END_IO)
+4139, 40, ISR activity (END_IO)
+4179, 40, ISR activity (END_IO)
+4219, 40, ISR activity (END_IO)
+4259, 40, ISR activity (END_IO)
+4299, 40, ISR activity (END_IO)
+4339, 40, ISR activity (END_IO)
+4379, 40, ISR activity (END_IO)
+4419, 40, ISR activity (END_IO)
+4459, 40, ISR activity (END_IO)
+4499, 40, ISR activity (END_IO)
+4539, 40, ISR activity (END_IO)
+4579, 40, ISR activity (END_IO)
+4619, 40, ISR activity (END_IO)
+4659, 40, ISR activity (END_IO)
+4699, 40, ISR activity (END_IO)
+4739, 40, ISR activity (END_IO)
+4779, 40, ISR activity (END_IO)
+4819, 40, ISR activity (END_IO)
+4859, 40, ISR activity (END_IO)
+4899, 40, ISR activity (END_IO)
+4939, 40, ISR activity (END_IO)
+4979, 36, ISR activity (END_IO)
+5015, 1, IRET
+5016, 96, CPU burst
+5112, 1, switch to kernel mode (SYSCALL)
+5113, 30, save context
+5143, 1, find vector 8 in memory position 16
+5144, 1, obtain ISR address 0X06EF
+5145, 40, ISR activity (SYSCALL)
+5185, 40, ISR activity (SYSCALL)
+5225, 40, ISR activity (SYSCALL)
+5265, 40, ISR activity (SYSCALL)
+5305, 40, ISR activity (SYSCALL)
+5345, 40, ISR activity (SYSCALL)
+5385, 40, ISR activity (SYSCALL)
+5425, 40, ISR activity (SYSCALL)
+5465, 40, ISR activity (SYSCALL)
+5505, 40, ISR activity (SYSCALL)
+5545, 40, ISR activity (SYSCALL)
+5585, 40, ISR activity (SYSCALL)
+5625, 40, ISR activity (SYSCALL)
+5665, 40, ISR activity (SYSCALL)
+5705, 40, ISR activity (SYSCALL)
+5745, 40, ISR activity (SYSCALL)
+5785, 40, ISR activity (SYSCALL)
+5825, 40, ISR activity (SYSCALL)
+5865, 40, ISR activity (SYSCALL)
+5905, 40, ISR activity (SYSCALL)
+5945, 40, ISR activity (SYSCALL)
+5985, 40, ISR activity (SYSCALL)
+6025, 40, ISR activity (SYSCALL)
+6065, 40, ISR activity (SYSCALL)
+6105, 40, ISR activity (SYSCALL)
+6145, 1, IRET
+6146, 54, CPU burst
+6200, 1, switch to kernel mode (END_IO)
+6201, 30, save context
+6231, 1, find vector 8 in memory position 16
+6232, 1, obtain ISR address 0X06EF
+6233, 40, ISR activity (END_IO)
+6273, 40, ISR activity (END_IO)
+6313, 40, ISR activity (END_IO)
+6353, 40, ISR activity (END_IO)
+6393, 40, ISR activity (END_IO)
+6433, 40, ISR activity (END_IO)
+6473, 40, ISR activity (END_IO)
+6513, 40, ISR activity (END_IO)
+6553, 40, ISR activity (END_IO)
+6593, 40, ISR activity (END_IO)
+6633, 40, ISR activity (END_IO)
+6673, 40, ISR activity (END_IO)
+6713, 40, ISR activity (END_IO)
+6753, 40, ISR activity (END_IO)
+6793, 40, ISR activity (END_IO)
+6833, 40, ISR activity (END_IO)
+6873, 40, ISR activity (END_IO)
+6913, 40, ISR activity (END_IO)
+6953, 40, ISR activity (END_IO)
+6993, 40, ISR activity (END_IO)
+7033, 40, ISR activity (END_IO)
+7073, 40, ISR activity (END_IO)
+7113, 40, ISR activity (END_IO)
+7153, 40, ISR activity (END_IO)
+7193, 40, ISR activity (END_IO)
+7233, 1, IRET
+7234, 77, CPU burst
+7311, 1, switch to kernel mode (SYSCALL)
+7312, 30, save context
+7342, 1, find vector 11 in memory position 22
+7343, 1, obtain ISR address 0X01F8
+7344, 40, ISR activity (SYSCALL)
+7384, 40, ISR activity (SYSCALL)
+7424, 40, ISR activity (SYSCALL)
+7464, 40, ISR activity (SYSCALL)
+7504, 40, ISR activity (SYSCALL)
+7544, 40, ISR activity (SYSCALL)
+7584, 40, ISR activity (SYSCALL)
+7624, 40, ISR activity (SYSCALL)
+7664, 40, ISR activity (SYSCALL)
+7704, 40, ISR activity (SYSCALL)
+7744, 40, ISR activity (SYSCALL)
+7784, 40, ISR activity (SYSCALL)
+7824, 40, ISR activity (SYSCALL)
+7864, 3, ISR activity (SYSCALL)
+7867, 1, IRET
+7868, 33, CPU burst
+7901, 1, switch to kernel mode (END_IO)
+7902, 30, save context
+7932, 1, find vector 11 in memory position 22
+7933, 1, obtain ISR address 0X01F8
+7934, 40, ISR activity (END_IO)
+7974, 40, ISR activity (END_IO)
+8014, 40, ISR activity (END_IO)
+8054, 40, ISR activity (END_IO)
+8094, 40, ISR activity (END_IO)
+8134, 40, ISR activity (END_IO)
+8174, 40, ISR activity (END_IO)
+8214, 40, ISR activity (END_IO)
+8254, 40, ISR activity (END_IO)
+8294, 40, ISR activity (END_IO)
+8334, 40, ISR activity (END_IO)
+8374, 40, ISR activity (END_IO)
+8414, 40, ISR activity (END_IO)
+8454, 3, ISR activity (END_IO)
+8457, 1, IRET
+8458, 60, CPU burst
+8518, 1, switch to kernel mode (SYSCALL)
+8519, 30, save context
+8549, 1, find vector 16 in memory position 32
+8550, 1, obtain ISR address 0X02DF
+8551, 40, ISR activity (SYSCALL)
+8591, 40, ISR activity (SYSCALL)
+8631, 40, ISR activity (SYSCALL)
+8671, 40, ISR activity (SYSCALL)
+8711, 40, ISR activity (SYSCALL)
+8751, 40, ISR activity (SYSCALL)
+8791, 40, ISR activity (SYSCALL)
+8831, 40, ISR activity (SYSCALL)
+8871, 40, ISR activity (SYSCALL)
+8911, 40, ISR activity (SYSCALL)
+8951, 40, ISR activity (SYSCALL)
+8991, 40, ISR activity (SYSCALL)
+9031, 40, ISR activity (SYSCALL)
+9071, 40, ISR activity (SYSCALL)
+9111, 40, ISR activity (SYSCALL)
+9151, 40, ISR activity (SYSCALL)
+9191, 40, ISR activity (SYSCALL)
+9231, 40, ISR activity (SYSCALL)
+9271, 40, ISR activity (SYSCALL)
+9311, 40, ISR activity (SYSCALL)
+9351, 40, ISR activity (SYSCALL)
+9391, 40, ISR activity (SYSCALL)
+9431, 40, ISR activity (SYSCALL)
+9471, 36, ISR activity (SYSCALL)
+9507, 1, IRET
+9508, 21, CPU burst
+9529, 1, switch to kernel mode (END_IO)
+9530, 30, save context
+9560, 1, find vector 16 in memory position 32
+9561, 1, obtain ISR address 0X02DF
+9562, 40, ISR activity (END_IO)
+9602, 40, ISR activity (END_IO)
+9642, 40, ISR activity (END_IO)
+9682, 40, ISR activity (END_IO)
+9722, 40, ISR activity (END_IO)
+9762, 40, ISR activity (END_IO)
+9802, 40, ISR activity (END_IO)
+9842, 40, ISR activity (END_IO)
+9882, 40, ISR activity (END_IO)
+9922, 40, ISR activity (END_IO)
+9962, 40, ISR activity (END_IO)
+10002, 40, ISR activity (END_IO)
+10042, 40, ISR activity (END_IO)
+10082, 40, ISR activity (END_IO)
+10122, 40, ISR activity (END_IO)
+10162, 40, ISR activity (END_IO)
+10202, 40, ISR activity (END_IO)
+10242, 40, ISR activity (END_IO)
+10282, 40, ISR activity (END_IO)
+10322, 40, ISR activity (END_IO)
+10362, 40, ISR activity (END_IO)
+10402, 40, ISR activity (END_IO)
+10442, 40, ISR activity (END_IO)
+10482, 36, ISR activity (END_IO)
+10518, 1, IRET
+10519, 19, CPU burst
+10538, 1, switch to kernel mode (SYSCALL)
+10539, 30, save context
+10569, 1, find vector 2 in memory position 4
+10570, 1, obtain ISR address 0X0695
+10571, 40, ISR activity (SYSCALL)
+10611, 40, ISR activity (SYSCALL)
+10651, 40, ISR activity (SYSCALL)
+10691, 30, ISR activity (SYSCALL)
+10721, 1, IRET
+10722, 26, CPU burst
+10748, 1, switch to kernel mode (END_IO)
+10749, 30, save context
+10779, 1, find vector 2 in memory position 4
+10780, 1, obtain ISR address 0X0695
+10781, 40, ISR activity (END_IO)
+10821, 40, ISR activity (END_IO)
+10861, 40, ISR activity (END_IO)
+10901, 30, ISR activity (END_IO)
+10931, 1, IRET
+10932, 38, CPU burst
+10970, 1, switch to kernel mode (SYSCALL)
+10971, 30, save context
+11001, 1, find vector 16 in memory position 32
+11002, 1, obtain ISR address 0X02DF
+11003, 40, ISR activity (SYSCALL)
+11043, 40, ISR activity (SYSCALL)
+11083, 40, ISR activity (SYSCALL)
+11123, 40, ISR activity (SYSCALL)
+11163, 40, ISR activity (SYSCALL)
+11203, 40, ISR activity (SYSCALL)
+11243, 40, ISR activity (SYSCALL)
+11283, 40, ISR activity (SYSCALL)
+11323, 40, ISR activity (SYSCALL)
+11363, 40, ISR activity (SYSCALL)
+11403, 40, ISR activity (SYSCALL)
+11443, 40, ISR activity (SYSCALL)
+11483, 40, ISR activity (SYSCALL)
+11523, 40, ISR activity (SYSCALL)
+11563, 40, ISR activity (SYSCALL)
+11603, 40, ISR activity (SYSCALL)
+11643, 40, ISR activity (SYSCALL)
+11683, 40, ISR activity (SYSCALL)
+11723, 40, ISR activity (SYSCALL)
+11763, 40, ISR activity (SYSCALL)
+11803, 40, ISR activity (SYSCALL)
+11843, 40, ISR activity (SYSCALL)
+11883, 40, ISR activity (SYSCALL)
+11923, 36, ISR activity (SYSCALL)
+11959, 1, IRET
+11960, 28, CPU burst
+11988, 1, switch to kernel mode (END_IO)
+11989, 30, save context
+12019, 1, find vector 16 in memory position 32
+12020, 1, obtain ISR address 0X02DF
+12021, 40, ISR activity (END_IO)
+12061, 40, ISR activity (END_IO)
+12101, 40, ISR activity (END_IO)
+12141, 40, ISR activity (END_IO)
+12181, 40, ISR activity (END_IO)
+12221, 40, ISR activity (END_IO)
+12261, 40, ISR activity (END_IO)
+12301, 40, ISR activity (END_IO)
+12341, 40, ISR activity (END_IO)
+12381, 40, ISR activity (END_IO)
+12421, 40, ISR activity (END_IO)
+12461, 40, ISR activity (END_IO)
+12501, 40, ISR activity (END_IO)
+12541, 40, ISR activity (END_IO)
+12581, 40, ISR activity (END_IO)
+12621, 40, ISR activity (END_IO)
+12661, 40, ISR activity (END_IO)
+12701, 40, ISR activity (END_IO)
+12741, 40, ISR activity (END_IO)
+12781, 40, ISR activity (END_IO)
+12821, 40, ISR activity (END_IO)
+12861, 40, ISR activity (END_IO)
+12901, 40, ISR activity (END_IO)
+12941, 36, ISR activity (END_IO)
+12977, 1, IRET
+12978, 65, CPU burst
+13043, 1, switch to kernel mode (SYSCALL)
+13044, 30, save context
+13074, 1, find vector 16 in memory position 32
+13075, 1, obtain ISR address 0X02DF
+13076, 40, ISR activity (SYSCALL)
+13116, 40, ISR activity (SYSCALL)
+13156, 40, ISR activity (SYSCALL)
+13196, 40, ISR activity (SYSCALL)
+13236, 40, ISR activity (SYSCALL)
+13276, 40, ISR activity (SYSCALL)
+13316, 40, ISR activity (SYSCALL)
+13356, 40, ISR activity (SYSCALL)
+13396, 40, ISR activity (SYSCALL)
+13436, 40, ISR activity (SYSCALL)
+13476, 40, ISR activity (SYSCALL)
+13516, 40, ISR activity (SYSCALL)
+13556, 40, ISR activity (SYSCALL)
+13596, 40, ISR activity (SYSCALL)
+13636, 40, ISR activity (SYSCALL)
+13676, 40, ISR activity (SYSCALL)
+13716, 40, ISR activity (SYSCALL)
+13756, 40, ISR activity (SYSCALL)
+13796, 40, ISR activity (SYSCALL)
+13836, 40, ISR activity (SYSCALL)
+13876, 40, ISR activity (SYSCALL)
+13916, 40, ISR activity (SYSCALL)
+13956, 40, ISR activity (SYSCALL)
+13996, 36, ISR activity (SYSCALL)
+14032, 1, IRET
+14033, 88, CPU burst
+14121, 1, switch to kernel mode (END_IO)
+14122, 30, save context
+14152, 1, find vector 16 in memory position 32
+14153, 1, obtain ISR address 0X02DF
+14154, 40, ISR activity (END_IO)
+14194, 40, ISR activity (END_IO)
+14234, 40, ISR activity (END_IO)
+14274, 40, ISR activity (END_IO)
+14314, 40, ISR activity (END_IO)
+14354, 40, ISR activity (END_IO)
+14394, 40, ISR activity (END_IO)
+14434, 40, ISR activity (END_IO)
+14474, 40, ISR activity (END_IO)
+14514, 40, ISR activity (END_IO)
+14554, 40, ISR activity (END_IO)
+14594, 40, ISR activity (END_IO)
+14634, 40, ISR activity (END_IO)
+14674, 40, ISR activity (END_IO)
+14714, 40, ISR activity (END_IO)
+14754, 40, ISR activity (END_IO)
+14794, 40, ISR activity (END_IO)
+14834, 40, ISR activity (END_IO)
+14874, 40, ISR activity (END_IO)
+14914, 40, ISR activity (END_IO)
+14954, 40, ISR activity (END_IO)
+14994, 40, ISR activity (END_IO)
+15034, 40, ISR activity (END_IO)
+15074, 36, ISR activity (END_IO)
+15110, 1, IRET
+15111, 100, CPU burst
+15211, 1, switch to kernel mode (SYSCALL)
+15212, 30, save context
+15242, 1, find vector 17 in memory position 34
+15243, 1, obtain ISR address 0X05B3
+15244, 40, ISR activity (SYSCALL)
+15284, 40, ISR activity (SYSCALL)
+15324, 40, ISR activity (SYSCALL)
+15364, 40, ISR activity (SYSCALL)
+15404, 40, ISR activity (SYSCALL)
+15444, 35, ISR activity (SYSCALL)
+15479, 1, IRET
+15480, 28, CPU burst
+15508, 1, switch to kernel mode (END_IO)
+15509, 30, save context
+15539, 1, find vector 17 in memory position 34
+15540, 1, obtain ISR address 0X05B3
+15541, 40, ISR activity (END_IO)
+15581, 40, ISR activity (END_IO)
+15621, 40, ISR activity (END_IO)
+15661, 40, ISR activity (END_IO)
+15701, 40, ISR activity (END_IO)
+15741, 35, ISR activity (END_IO)
+15776, 1, IRET
+15777, 25, CPU burst
+15802, 1, switch to kernel mode (SYSCALL)
+15803, 30, save context
+15833, 1, find vector 1 in memory position 2
+15834, 1, obtain ISR address 0X029C
+15835, 40, ISR activity (SYSCALL)
+15875, 40, ISR activity (SYSCALL)
+15915, 20, ISR activity (SYSCALL)
+15935, 1, IRET
+15936, 21, CPU burst
+15957, 1, switch to kernel mode (END_IO)
+15958, 30, save context
+15988, 1, find vector 1 in memory position 2
+15989, 1, obtain ISR address 0X029C
+15990, 40, ISR activity (END_IO)
+16030, 40, ISR activity (END_IO)
+16070, 20, ISR activity (END_IO)
+16090, 1, IRET
+16091, 25, CPU burst
+16116, 1, switch to kernel mode (SYSCALL)
+16117, 30, save context
+16147, 1, find vector 19 in memory position 38
+16148, 1, obtain ISR address 0X0765
+16149, 40, ISR activity (SYSCALL)
+16189, 40, ISR activity (SYSCALL)
+16229, 40, ISR activity (SYSCALL)
+16269, 40, ISR activity (SYSCALL)
+16309, 40, ISR activity (SYSCALL)
+16349, 40, ISR activity (SYSCALL)
+16389, 40, ISR activity (SYSCALL)
+16429, 40, ISR activity (SYSCALL)
+16469, 40, ISR activity (SYSCALL)
+16509, 40, ISR activity (SYSCALL)
+16549, 40, ISR activity (SYSCALL)
+16589, 40, ISR activity (SYSCALL)
+16629, 40, ISR activity (SYSCALL)
+16669, 40, ISR activity (SYSCALL)
+16709, 40, ISR activity (SYSCALL)
+16749, 40, ISR activity (SYSCALL)
+16789, 12, ISR activity (SYSCALL)
+16801, 1, IRET
+16802, 34, CPU burst
+16836, 1, switch to kernel mode (END_IO)
+16837, 30, save context
+16867, 1, find vector 19 in memory position 38
+16868, 1, obtain ISR address 0X0765
+16869, 40, ISR activity (END_IO)
+16909, 40, ISR activity (END_IO)
+16949, 40, ISR activity (END_IO)
+16989, 40, ISR activity (END_IO)
+17029, 40, ISR activity (END_IO)
+17069, 40, ISR activity (END_IO)
+17109, 40, ISR activity (END_IO)
+17149, 40, ISR activity (END_IO)
+17189, 40, ISR activity (END_IO)
+17229, 40, ISR activity (END_IO)
+17269, 40, ISR activity (END_IO)
+17309, 40, ISR activity (END_IO)
+17349, 40, ISR activity (END_IO)
+17389, 40, ISR activity (END_IO)
+17429, 40, ISR activity (END_IO)
+17469, 40, ISR activity (END_IO)
+17509, 12, ISR activity (END_IO)
+17521, 1, IRET
+17522, 34, CPU burst
+17556, 1, switch to kernel mode (SYSCALL)
+17557, 30, save context
+17587, 1, find vector 8 in memory position 16
+17588, 1, obtain ISR address 0X06EF
+17589, 40, ISR activity (SYSCALL)
+17629, 40, ISR activity (SYSCALL)
+17669, 40, ISR activity (SYSCALL)
+17709, 40, ISR activity (SYSCALL)
+17749, 40, ISR activity (SYSCALL)
+17789, 40, ISR activity (SYSCALL)
+17829, 40, ISR activity (SYSCALL)
+17869, 40, ISR activity (SYSCALL)
+17909, 40, ISR activity (SYSCALL)
+17949, 40, ISR activity (SYSCALL)
+17989, 40, ISR activity (SYSCALL)
+18029, 40, ISR activity (SYSCALL)
+18069, 40, ISR activity (SYSCALL)
+18109, 40, ISR activity (SYSCALL)
+18149, 40, ISR activity (SYSCALL)
+18189, 40, ISR activity (SYSCALL)
+18229, 40, ISR activity (SYSCALL)
+18269, 40, ISR activity (SYSCALL)
+18309, 40, ISR activity (SYSCALL)
+18349, 40, ISR activity (SYSCALL)
+18389, 40, ISR activity (SYSCALL)
+18429, 40, ISR activity (SYSCALL)
+18469, 40, ISR activity (SYSCALL)
+18509, 40, ISR activity (SYSCALL)
+18549, 40, ISR activity (SYSCALL)
+18589, 1, IRET
+18590, 59, CPU burst
+18649, 1, switch to kernel mode (END_IO)
+18650, 30, save context
+18680, 1, find vector 8 in memory position 16
+18681, 1, obtain ISR address 0X06EF
+18682, 40, ISR activity (END_IO)
+18722, 40, ISR activity (END_IO)
+18762, 40, ISR activity (END_IO)
+18802, 40, ISR activity (END_IO)
+18842, 40, ISR activity (END_IO)
+18882, 40, ISR activity (END_IO)
+18922, 40, ISR activity (END_IO)
+18962, 40, ISR activity (END_IO)
+19002, 40, ISR activity (END_IO)
+19042, 40, ISR activity (END_IO)
+19082, 40, ISR activity (END_IO)
+19122, 40, ISR activity (END_IO)
+19162, 40, ISR activity (END_IO)
+19202, 40, ISR activity (END_IO)
+19242, 40, ISR activity (END_IO)
+19282, 40, ISR activity (END_IO)
+19322, 40, ISR activity (END_IO)
+19362, 40, ISR activity (END_IO)
+19402, 40, ISR activity (END_IO)
+19442, 40, ISR activity (END_IO)
+19482, 40, ISR activity (END_IO)
+19522, 40, ISR activity (END_IO)
+19562, 40, ISR activity (END_IO)
+19602, 40, ISR activity (END_IO)
+19642, 40, ISR activity (END_IO)
+19682, 1, IRET
+19683, 44, CPU burst
+19727, 1, switch to kernel mode (SYSCALL)
+19728, 30, save context
+19758, 1, find vector 15 in memory position 30
+19759, 1, obtain ISR address 0X0584
+19760, 40, ISR activity (SYSCALL)
+19800, 28, ISR activity (SYSCALL)
+19828, 1, IRET
+19829, 51, CPU burst
+19880, 1, switch to kernel mode (END_IO)
+19881, 30, save context
+19911, 1, find vector 15 in memory position 30
+19912, 1, obtain ISR address 0X0584
+19913, 40, ISR activity (END_IO)
+19953, 28, ISR activity (END_IO)
+19981, 1, IRET
+19982, 87, CPU burst
+20069, 1, switch to kernel mode (SYSCALL)
+20070, 30, save context
+20100, 1, find vector 11 in memory position 22
+20101, 1, obtain ISR address 0X01F8
+20102, 40, ISR activity (SYSCALL)
+20142, 40, ISR activity (SYSCALL)
+20182, 40, ISR activity (SYSCALL)
+20222, 40, ISR activity (SYSCALL)
+20262, 40, ISR activity (SYSCALL)
+20302, 40, ISR activity (SYSCALL)
+20342, 40, ISR activity (SYSCALL)
+20382, 40, ISR activity (SYSCALL)
+20422, 40, ISR activity (SYSCALL)
+20462, 40, ISR activity (SYSCALL)
+20502, 40, ISR activity (SYSCALL)
+20542, 40, ISR activity (SYSCALL)
+20582, 40, ISR activity (SYSCALL)
+20622, 3, ISR activity (SYSCALL)
+20625, 1, IRET
+20626, 65, CPU burst
+20691, 1, switch to kernel mode (END_IO)
+20692, 30, save context
+20722, 1, find vector 11 in memory position 22
+20723, 1, obtain ISR address 0X01F8
+20724, 40, ISR activity (END_IO)
+20764, 40, ISR activity (END_IO)
+20804, 40, ISR activity (END_IO)
+20844, 40, ISR activity (END_IO)
+20884, 40, ISR activity (END_IO)
+20924, 40, ISR activity (END_IO)
+20964, 40, ISR activity (END_IO)
+21004, 40, ISR activity (END_IO)
+21044, 40, ISR activity (END_IO)
+21084, 40, ISR activity (END_IO)
+21124, 40, ISR activity (END_IO)
+21164, 40, ISR activity (END_IO)
+21204, 40, ISR activity (END_IO)
+21244, 3, ISR activity (END_IO)
+21247, 1, IRET
+21248, 48, CPU burst
+21296, 1, switch to kernel mode (SYSCALL)
+21297, 30, save context
+21327, 1, find vector 16 in memory position 32
+21328, 1, obtain ISR address 0X02DF
+21329, 40, ISR activity (SYSCALL)
+21369, 40, ISR activity (SYSCALL)
+21409, 40, ISR activity (SYSCALL)
+21449, 40, ISR activity (SYSCALL)
+21489, 40, ISR activity (SYSCALL)
+21529, 40, ISR activity (SYSCALL)
+21569, 40, ISR activity (SYSCALL)
+21609, 40, ISR activity (SYSCALL)
+21649, 40, ISR activity (SYSCALL)
+21689, 40, ISR activity (SYSCALL)
+21729, 40, ISR activity (SYSCALL)
+21769, 40, ISR activity (SYSCALL)
+21809, 40, ISR activity (SYSCALL)
+21849, 40, ISR activity (SYSCALL)
+21889, 40, ISR activity (SYSCALL)
+21929, 40, ISR activity (SYSCALL)
+21969, 40, ISR activity (SYSCALL)
+22009, 40, ISR activity (SYSCALL)
+22049, 40, ISR activity (SYSCALL)
+22089, 40, ISR activity (SYSCALL)
+22129, 40, ISR activity (SYSCALL)
+22169, 40, ISR activity (SYSCALL)
+22209, 40, ISR activity (SYSCALL)
+22249, 36, ISR activity (SYSCALL)
+22285, 1, IRET
+22286, 51, CPU burst
+22337, 1, switch to kernel mode (END_IO)
+22338, 30, save context
+22368, 1, find vector 16 in memory position 32
+22369, 1, obtain ISR address 0X02DF
+22370, 40, ISR activity (END_IO)
+22410, 40, ISR activity (END_IO)
+22450, 40, ISR activity (END_IO)
+22490, 40, ISR activity (END_IO)
+22530, 40, ISR activity (END_IO)
+22570, 40, ISR activity (END_IO)
+22610, 40, ISR activity (END_IO)
+22650, 40, ISR activity (END_IO)
+22690, 40, ISR activity (END_IO)
+22730, 40, ISR activity (END_IO)
+22770, 40, ISR activity (END_IO)
+22810, 40, ISR activity (END_IO)
+22850, 40, ISR activity (END_IO)
+22890, 40, ISR activity (END_IO)
+22930, 40, ISR activity (END_IO)
+22970, 40, ISR activity (END_IO)
+23010, 40, ISR activity (END_IO)
+23050, 40, ISR activity (END_IO)
+23090, 40, ISR activity (END_IO)
+23130, 40, ISR activity (END_IO)
+23170, 40, ISR activity (END_IO)
+23210, 40, ISR activity (END_IO)
+23250, 40, ISR activity (END_IO)
+23290, 36, ISR activity (END_IO)
+23326, 1, IRET
+23327, 37, CPU burst
+23364, 1, switch to kernel mode (SYSCALL)
+23365, 30, save context
+23395, 1, find vector 1 in memory position 2
+23396, 1, obtain ISR address 0X029C
+23397, 40, ISR activity (SYSCALL)
+23437, 40, ISR activity (SYSCALL)
+23477, 20, ISR activity (SYSCALL)
+23497, 1, IRET
+23498, 18, CPU burst
+23516, 1, switch to kernel mode (END_IO)
+23517, 30, save context
+23547, 1, find vector 1 in memory position 2
+23548, 1, obtain ISR address 0X029C
+23549, 40, ISR activity (END_IO)
+23589, 40, ISR activity (END_IO)
+23629, 20, ISR activity (END_IO)
+23649, 1, IRET
+23650, 11, CPU burst
+23661, 1, switch to kernel mode (SYSCALL)
+23662, 30, save context
+23692, 1, find vector 2 in memory position 4
+23693, 1, obtain ISR address 0X0695
+23694, 40, ISR activity (SYSCALL)
+23734, 40, ISR activity (SYSCALL)
+23774, 40, ISR activity (SYSCALL)
+23814, 30, ISR activity (SYSCALL)
+23844, 1, IRET
+23845, 46, CPU burst
+23891, 1, switch to kernel mode (END_IO)
+23892, 30, save context
+23922, 1, find vector 2 in memory position 4
+23923, 1, obtain ISR address 0X0695
+23924, 40, ISR activity (END_IO)
+23964, 40, ISR activity (END_IO)
+24004, 40, ISR activity (END_IO)
+24044, 30, ISR activity (END_IO)
+24074, 1, IRET
+24075, 33, CPU burst
+24108, 1, switch to kernel mode (SYSCALL)
+24109, 30, save context
+24139, 1, find vector 12 in memory position 24
+24140, 1, obtain ISR address 0X03B9
+24141, 40, ISR activity (SYSCALL)
+24181, 40, ISR activity (SYSCALL)
+24221, 40, ISR activity (SYSCALL)
+24261, 25, ISR activity (SYSCALL)
+24286, 1, IRET
+24287, 75, CPU burst
+24362, 1, switch to kernel mode (END_IO)
+24363, 30, save context
+24393, 1, find vector 12 in memory position 24
+24394, 1, obtain ISR address 0X03B9
+24395, 40, ISR activity (END_IO)
+24435, 40, ISR activity (END_IO)
+24475, 40, ISR activity (END_IO)
+24515, 25, ISR activity (END_IO)
+24540, 1, IRET
+24541, 88, CPU burst
+24629, 1, switch to kernel mode (SYSCALL)
+24630, 30, save context
+24660, 1, find vector 18 in memory position 36
+24661, 1, obtain ISR address 0X060A
+24662, 40, ISR activity (SYSCALL)
+24702, 40, ISR activity (SYSCALL)
+24742, 40, ISR activity (SYSCALL)
+24782, 3, ISR activity (SYSCALL)
+24785, 1, IRET
+24786, 29, CPU burst
+24815, 1, switch to kernel mode (END_IO)
+24816, 30, save context
+24846, 1, find vector 18 in memory position 36
+24847, 1, obtain ISR address 0X060A
+24848, 40, ISR activity (END_IO)
+24888, 40, ISR activity (END_IO)
+24928, 40, ISR activity (END_IO)
+24968, 3, ISR activity (END_IO)
+24971, 1, IRET
+24972, 28, CPU burst
+25000, 1, switch to kernel mode (SYSCALL)
+25001, 30, save context
+25031, 1, find vector 1 in memory position 2
+25032, 1, obtain ISR address 0X029C
+25033, 40, ISR activity (SYSCALL)
+25073, 40, ISR activity (SYSCALL)
+25113, 20, ISR activity (SYSCALL)
+25133, 1, IRET
+25134, 69, CPU burst
+25203, 1, switch to kernel mode (END_IO)
+25204, 30, save context
+25234, 1, find vector 1 in memory position 2
+25235, 1, obtain ISR address 0X029C
+25236, 40, ISR activity (END_IO)
+25276, 40, ISR activity (END_IO)
+25316, 20, ISR activity (END_IO)
+25336, 1, IRET
+25337, 48, CPU burst
+25385, 1, switch to kernel mode (SYSCALL)
+25386, 30, save context
+25416, 1, find vector 4 in memory position 8
+25417, 1, obtain ISR address 0X0292
+25418, 40, ISR activity (SYSCALL)
+25458, 40, ISR activity (SYSCALL)
+25498, 40, ISR activity (SYSCALL)
+25538, 40, ISR activity (SYSCALL)
+25578, 40, ISR activity (SYSCALL)
+25618, 40, ISR activity (SYSCALL)
+25658, 10, ISR activity (SYSCALL)
+25668, 1, IRET
+25669, 36, CPU burst
+25705, 1, switch to kernel mode (END_IO)
+25706, 30, save context
+25736, 1, find vector 4 in memory position 8
+25737, 1, obtain ISR address 0X0292
+25738, 40, ISR activity (END_IO)
+25778, 40, ISR activity (END_IO)
+25818, 40, ISR activity (END_IO)
+25858, 40, ISR activity (END_IO)
+25898, 40, ISR activity (END_IO)
+25938, 40, ISR activity (END_IO)
+25978, 10, ISR activity (END_IO)
+25988, 1, IRET
+25989, 99, CPU burst
+26088, 1, switch to kernel mode (SYSCALL)
+26089, 30, save context
+26119, 1, find vector 18 in memory position 36
+26120, 1, obtain ISR address 0X060A
+26121, 40, ISR activity (SYSCALL)
+26161, 40, ISR activity (SYSCALL)
+26201, 40, ISR activity (SYSCALL)
+26241, 3, ISR activity (SYSCALL)
+26244, 1, IRET
+26245, 56, CPU burst
+26301, 1, switch to kernel mode (END_IO)
+26302, 30, save context
+26332, 1, find vector 18 in memory position 36
+26333, 1, obtain ISR address 0X060A
+26334, 40, ISR activity (END_IO)
+26374, 40, ISR activity (END_IO)
+26414, 40, ISR activity (END_IO)
+26454, 3, ISR activity (END_IO)
+26457, 1, IRET
+26458, 61, CPU burst
+26519, 1, switch to kernel mode (SYSCALL)
+26520, 30, save context
+26550, 1, find vector 16 in memory position 32
+26551, 1, obtain ISR address 0X02DF
+26552, 40, ISR activity (SYSCALL)
+26592, 40, ISR activity (SYSCALL)
+26632, 40, ISR activity (SYSCALL)
+26672, 40, ISR activity (SYSCALL)
+26712, 40, ISR activity (SYSCALL)
+26752, 40, ISR activity (SYSCALL)
+26792, 40, ISR activity (SYSCALL)
+26832, 40, ISR activity (SYSCALL)
+26872, 40, ISR activity (SYSCALL)
+26912, 40, ISR activity (SYSCALL)
+26952, 40, ISR activity (SYSCALL)
+26992, 40, ISR activity (SYSCALL)
+27032, 40, ISR activity (SYSCALL)
+27072, 40, ISR activity (SYSCALL)
+27112, 40, ISR activity (SYSCALL)
+27152, 40, ISR activity (SYSCALL)
+27192, 40, ISR activity (SYSCALL)
+27232, 40, ISR activity (SYSCALL)
+27272, 40, ISR activity (SYSCALL)
+27312, 40, ISR activity (SYSCALL)
+27352, 40, ISR activity (SYSCALL)
+27392, 40, ISR activity (SYSCALL)
+27432, 40, ISR activity (SYSCALL)
+27472, 36, ISR activity (SYSCALL)
+27508, 1, IRET
+27509, 35, CPU burst
+27544, 1, switch to kernel mode (END_IO)
+27545, 30, save context
+27575, 1, find vector 16 in memory position 32
+27576, 1, obtain ISR address 0X02DF
+27577, 40, ISR activity (END_IO)
+27617, 40, ISR activity (END_IO)
+27657, 40, ISR activity (END_IO)
+27697, 40, ISR activity (END_IO)
+27737, 40, ISR activity (END_IO)
+27777, 40, ISR activity (END_IO)
+27817, 40, ISR activity (END_IO)
+27857, 40, ISR activity (END_IO)
+27897, 40, ISR activity (END_IO)
+27937, 40, ISR activity (END_IO)
+27977, 40, ISR activity (END_IO)
+28017, 40, ISR activity (END_IO)
+28057, 40, ISR activity (END_IO)
+28097, 40, ISR activity (END_IO)
+28137, 40, ISR activity (END_IO)
+28177, 40, ISR activity (END_IO)
+28217, 40, ISR activity (END_IO)
+28257, 40, ISR activity (END_IO)
+28297, 40, ISR activity (END_IO)
+28337, 40, ISR activity (END_IO)
+28377, 40, ISR activity (END_IO)
+28417, 40, ISR activity (END_IO)
+28457, 40, ISR activity (END_IO)
+28497, 36, ISR activity (END_IO)
+28533, 1, IRET
+28534, 54, CPU burst
+28588, 1, switch to kernel mode (SYSCALL)
+28589, 30, save context
+28619, 1, find vector 10 in memory position 20
+28620, 1, obtain ISR address 0X07B0
+28621, 40, ISR activity (SYSCALL)
+28661, 40, ISR activity (SYSCALL)
+28701, 40, ISR activity (SYSCALL)
+28741, 40, ISR activity (SYSCALL)
+28781, 40, ISR activity (SYSCALL)
+28821, 40, ISR activity (SYSCALL)
+28861, 40, ISR activity (SYSCALL)
+28901, 40, ISR activity (SYSCALL)
+28941, 40, ISR activity (SYSCALL)
+28981, 40, ISR activity (SYSCALL)
+29021, 40, ISR activity (SYSCALL)
+29061, 40, ISR activity (SYSCALL)
+29101, 40, ISR activity (SYSCALL)
+29141, 40, ISR activity (SYSCALL)
+29181, 4, ISR activity (SYSCALL)
+29185, 1, IRET
+29186, 83, CPU burst
+29269, 1, switch to kernel mode (END_IO)
+29270, 30, save context
+29300, 1, find vector 10 in memory position 20
+29301, 1, obtain ISR address 0X07B0
+29302, 40, ISR activity (END_IO)
+29342, 40, ISR activity (END_IO)
+29382, 40, ISR activity (END_IO)
+29422, 40, ISR activity (END_IO)
+29462, 40, ISR activity (END_IO)
+29502, 40, ISR activity (END_IO)
+29542, 40, ISR activity (END_IO)
+29582, 40, ISR activity (END_IO)
+29622, 40, ISR activity (END_IO)
+29662, 40, ISR activity (END_IO)
+29702, 40, ISR activity (END_IO)
+29742, 40, ISR activity (END_IO)
+29782, 40, ISR activity (END_IO)
+29822, 40, ISR activity (END_IO)
+29862, 4, ISR activity (END_IO)
+29866, 1, IRET
+29867, 51, CPU burst
+29918, 1, switch to kernel mode (SYSCALL)
+29919, 30, save context
+29949, 1, find vector 11 in memory position 22
+29950, 1, obtain ISR address 0X01F8
+29951, 40, ISR activity (SYSCALL)
+29991, 40, ISR activity (SYSCALL)
+30031, 40, ISR activity (SYSCALL)
+30071, 40, ISR activity (SYSCALL)
+30111, 40, ISR activity (SYSCALL)
+30151, 40, ISR activity (SYSCALL)
+30191, 40, ISR activity (SYSCALL)
+30231, 40, ISR activity (SYSCALL)
+30271, 40, ISR activity (SYSCALL)
+30311, 40, ISR activity (SYSCALL)
+30351, 40, ISR activity (SYSCALL)
+30391, 40, ISR activity (SYSCALL)
+30431, 40, ISR activity (SYSCALL)
+30471, 3, ISR activity (SYSCALL)
+30474, 1, IRET
+30475, 85, CPU burst
+30560, 1, switch to kernel mode (END_IO)
+30561, 30, save context
+30591, 1, find vector 11 in memory position 22
+30592, 1, obtain ISR address 0X01F8
+30593, 40, ISR activity (END_IO)
+30633, 40, ISR activity (END_IO)
+30673, 40, ISR activity (END_IO)
+30713, 40, ISR activity (END_IO)
+30753, 40, ISR activity (END_IO)
+30793, 40, ISR activity (END_IO)
+30833, 40, ISR activity (END_IO)
+30873, 40, ISR activity (END_IO)
+30913, 40, ISR activity (END_IO)
+30953, 40, ISR activity (END_IO)
+30993, 40, ISR activity (END_IO)
+31033, 40, ISR activity (END_IO)
+31073, 40, ISR activity (END_IO)
+31113, 3, ISR activity (END_IO)
+31116, 1, IRET
+31117, 48, CPU burst
+31165, 1, switch to kernel mode (SYSCALL)
+31166, 30, save context
+31196, 1, find vector 6 in memory position 12
+31197, 1, obtain ISR address 0X0639
+31198, 40, ISR activity (SYSCALL)
+31238, 40, ISR activity (SYSCALL)
+31278, 40, ISR activity (SYSCALL)
+31318, 40, ISR activity (SYSCALL)
+31358, 40, ISR activity (SYSCALL)
+31398, 40, ISR activity (SYSCALL)
+31438, 25, ISR activity (SYSCALL)
+31463, 1, IRET
+31464, 58, CPU burst
+31522, 1, switch to kernel mode (END_IO)
+31523, 30, save context
+31553, 1, find vector 6 in memory position 12
+31554, 1, obtain ISR address 0X0639
+31555, 40, ISR activity (END_IO)
+31595, 40, ISR activity (END_IO)
+31635, 40, ISR activity (END_IO)
+31675, 40, ISR activity (END_IO)
+31715, 40, ISR activity (END_IO)
+31755, 40, ISR activity (END_IO)
+31795, 25, ISR activity (END_IO)
+31820, 1, IRET
+31821, 21, CPU burst
+31842, 1, switch to kernel mode (SYSCALL)
+31843, 30, save context
+31873, 1, find vector 5 in memory position 10
+31874, 1, obtain ISR address 0X048B
+31875, 40, ISR activity (SYSCALL)
+31915, 40, ISR activity (SYSCALL)
+31955, 40, ISR activity (SYSCALL)
+31995, 40, ISR activity (SYSCALL)
+32035, 40, ISR activity (SYSCALL)
+32075, 11, ISR activity (SYSCALL)
+32086, 1, IRET
+32087, 62, CPU burst
+32149, 1, switch to kernel mode (END_IO)
+32150, 30, save context
+32180, 1, find vector 5 in memory position 10
+32181, 1, obtain ISR address 0X048B
+32182, 40, ISR activity (END_IO)
+32222, 40, ISR activity (END_IO)
+32262, 40, ISR activity (END_IO)
+32302, 40, ISR activity (END_IO)
+32342, 40, ISR activity (END_IO)
+32382, 11, ISR activity (END_IO)
+32393, 1, IRET
+32394, 41, CPU burst
+32435, 1, switch to kernel mode (SYSCALL)
+32436, 30, save context
+32466, 1, find vector 4 in memory position 8
+32467, 1, obtain ISR address 0X0292
+32468, 40, ISR activity (SYSCALL)
+32508, 40, ISR activity (SYSCALL)
+32548, 40, ISR activity (SYSCALL)
+32588, 40, ISR activity (SYSCALL)
+32628, 40, ISR activity (SYSCALL)
+32668, 40, ISR activity (SYSCALL)
+32708, 10, ISR activity (SYSCALL)
+32718, 1, IRET
+32719, 48, CPU burst
+32767, 1, switch to kernel mode (END_IO)
+32768, 30, save context
+32798, 1, find vector 4 in memory position 8
+32799, 1, obtain ISR address 0X0292
+32800, 40, ISR activity (END_IO)
+32840, 40, ISR activity (END_IO)
+32880, 40, ISR activity (END_IO)
+32920, 40, ISR activity (END_IO)
+32960, 40, ISR activity (END_IO)
+33000, 40, ISR activity (END_IO)
+33040, 10, ISR activity (END_IO)
+33050, 1, IRET
+33051, 63, CPU burst
